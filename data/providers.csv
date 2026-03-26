@@ -1,0 +1,101 @@
+provider_id,provider_name,specialty,address,city,state,zip_code,phone,email
+1,Provider 001,Pediatrics,6727 Park Ave,Stamford,CT,6086,(237)-750-6480,contact1@provider.com
+2,Provider 002,Neurology,2164 Highland Ave,Fairfield,CT,6290,(418)-295-9383,contact2@provider.com
+3,Provider 003,Gastroenterology,5215 Highland Ave,Stamford,CT,6775,(850)-363-1383,contact3@provider.com
+4,Provider 004,Cardiology,8946 Highland Ave,Stamford,CT,6247,(992)-511-7926,contact4@provider.com
+5,Provider 005,Gastroenterology,1909 Central Ave,Stamford,CT,6265,(842)-719-6807,contact5@provider.com
+6,Provider 006,Orthopedics,882 Central Ave,Bridgeport,CT,6305,(786)-954-1085,contact6@provider.com
+7,Provider 007,Oncology,5653 Park Ave,Waterbury,CT,6595,(779)-931-9737,contact7@provider.com
+8,Provider 008,Psychiatry,3931 Lake Ave,Stamford,CT,6291,(882)-932-3293,contact8@provider.com
+9,Provider 009,Neurology,8614 Park Ave,New Haven,CT,6335,(728)-796-4154,contact9@provider.com
+10,Provider 010,Pediatrics,7543 Central Ave,Hartford,CT,6728,(635)-621-2342,contact10@provider.com
+11,Provider 011,Orthopedics,1118 Valley Ave,Hartford,CT,6487,(419)-656-2279,contact11@provider.com
+12,Provider 012,Pediatrics,8722 Valley Ave,Fairfield,CT,6572,(731)-997-7468,contact12@provider.com
+13,Provider 013,Dermatology,9673 Valley Ave,Waterbury,CT,6433,(650)-905-9020,contact13@provider.com
+14,Provider 014,Neurology,2768 Park Ave,Fairfield,CT,6130,(696)-928-8499,contact14@provider.com
+15,Provider 015,Radiology,8508 Highland Ave,New Haven,CT,6711,(417)-666-8755,contact15@provider.com
+16,Provider 016,Cardiology,2669 Highland Ave,Stamford,CT,6943,(321)-816-7694,contact16@provider.com
+17,Provider 017,Orthopedics,2080 Lake Ave,Fairfield,CT,6296,(241)-735-3511,contact17@provider.com
+18,Provider 018,Orthopedics,6186 Lake Ave,Stamford,CT,6310,(501)-697-1458,contact18@provider.com
+19,Provider 019,Radiology,2428 Highland Ave,Bridgeport,CT,6049,(512)-490-4532,contact19@provider.com
+20,Provider 020,Radiology,8108 Central Ave,New Haven,CT,6560,(557)-269-1732,contact20@provider.com
+21,Provider 021,Neurology,7983 Highland Ave,Stamford,CT,6579,(663)-545-7181,contact21@provider.com
+22,Provider 022,Oncology,2275 Park Ave,Fairfield,CT,6651,(671)-979-8371,contact22@provider.com
+23,Provider 023,Oncology,2540 Lake Ave,New Haven,CT,6819,(839)-880-7711,contact23@provider.com
+24,Provider 024,Neurology,3914 Valley Ave,Stamford,CT,6553,(246)-886-8259,contact24@provider.com
+25,Provider 025,Dermatology,1550 Park Ave,Waterbury,CT,6025,(785)-845-6060,contact25@provider.com
+26,Provider 026,Gastroenterology,2128 Highland Ave,New Haven,CT,6197,(833)-754-1866,contact26@provider.com
+27,Provider 027,Psychiatry,8648 Park Ave,Bridgeport,CT,6514,(219)-323-9713,contact27@provider.com
+28,Provider 028,Radiology,410 Lake Ave,Hartford,CT,6251,(922)-793-8278,contact28@provider.com
+29,Provider 029,Orthopedics,8841 Highland Ave,Stamford,CT,6411,(803)-246-9052,contact29@provider.com
+30,Provider 030,Cardiology,5669 Valley Ave,Hartford,CT,6424,(224)-740-6199,contact30@provider.com
+31,Provider 031,Neurology,4313 Central Ave,New Haven,CT,6101,(754)-372-5675,contact31@provider.com
+32,Provider 032,Radiology,3092 Lake Ave,New Haven,CT,6157,(514)-617-3772,contact32@provider.com
+33,Provider 033,Cardiology,5429 Park Ave,New Haven,CT,6730,(259)-505-7388,contact33@provider.com
+34,Provider 034,Orthopedics,5343 Park Ave,Bridgeport,CT,6914,(531)-464-7152,contact34@provider.com
+35,Provider 035,Orthopedics,949 Park Ave,Hartford,CT,6770,(811)-800-4874,contact35@provider.com
+36,Provider 036,Oncology,8433 Highland Ave,Bridgeport,CT,6972,(317)-475-1993,contact36@provider.com
+37,Provider 037,Pediatrics,7715 Highland Ave,Bridgeport,CT,6067,(695)-229-7676,contact37@provider.com
+38,Provider 038,General Practice,405 Lake Ave,Fairfield,CT,6986,(800)-891-2663,contact38@provider.com
+39,Provider 039,General Practice,9188 Park Ave,Stamford,CT,6581,(616)-656-2374,contact39@provider.com
+40,Provider 040,Gastroenterology,3433 Park Ave,Stamford,CT,6553,(372)-451-9806,contact40@provider.com
+41,Provider 041,Neurology,9195 Valley Ave,New Haven,CT,6001,(675)-835-5739,contact41@provider.com
+42,Provider 042,Radiology,108 Central Ave,Bridgeport,CT,6279,(812)-456-7228,contact42@provider.com
+43,Provider 043,Pediatrics,3585 Highland Ave,Fairfield,CT,6288,(246)-365-9750,contact43@provider.com
+44,Provider 044,Psychiatry,1245 Lake Ave,New Haven,CT,6404,(915)-325-3288,contact44@provider.com
+45,Provider 045,Gastroenterology,4678 Valley Ave,Hartford,CT,6625,(716)-525-6613,contact45@provider.com
+46,Provider 046,Dermatology,7517 Lake Ave,Hartford,CT,6678,(529)-549-4450,contact46@provider.com
+47,Provider 047,Oncology,9922 Lake Ave,New Haven,CT,6935,(908)-336-1033,contact47@provider.com
+48,Provider 048,Psychiatry,7907 Central Ave,New Haven,CT,6688,(377)-623-9011,contact48@provider.com
+49,Provider 049,Neurology,8916 Central Ave,Waterbury,CT,6666,(279)-751-1507,contact49@provider.com
+50,Provider 050,Oncology,2122 Lake Ave,Bridgeport,CT,6847,(815)-566-7336,contact50@provider.com
+51,Provider 051,Radiology,238 Central Ave,Bridgeport,CT,6379,(397)-655-1153,contact51@provider.com
+52,Provider 052,General Practice,424 Lake Ave,Waterbury,CT,6943,(926)-566-4137,contact52@provider.com
+53,Provider 053,Orthopedics,5067 Park Ave,Hartford,CT,6505,(571)-237-5599,contact53@provider.com
+54,Provider 054,Oncology,3525 Central Ave,Hartford,CT,6840,(853)-605-2817,contact54@provider.com
+55,Provider 055,Dermatology,9424 Highland Ave,Bridgeport,CT,6174,(765)-398-3875,contact55@provider.com
+56,Provider 056,Orthopedics,9736 Park Ave,Waterbury,CT,6066,(330)-465-4734,contact56@provider.com
+57,Provider 057,Gastroenterology,4594 Park Ave,Waterbury,CT,6023,(909)-894-9731,contact57@provider.com
+58,Provider 058,Psychiatry,4243 Highland Ave,Bridgeport,CT,6002,(637)-856-1849,contact58@provider.com
+59,Provider 059,Pediatrics,7186 Valley Ave,Stamford,CT,6124,(896)-730-8644,contact59@provider.com
+60,Provider 060,Oncology,6022 Highland Ave,New Haven,CT,6905,(938)-429-1769,contact60@provider.com
+61,Provider 061,Dermatology,6982 Highland Ave,Bridgeport,CT,6323,(205)-601-4188,contact61@provider.com
+62,Provider 062,Pediatrics,1440 Highland Ave,New Haven,CT,6755,(431)-906-7943,contact62@provider.com
+63,Provider 063,Orthopedics,4195 Park Ave,Hartford,CT,6337,(518)-264-2584,contact63@provider.com
+64,Provider 064,Cardiology,7963 Valley Ave,New Haven,CT,6606,(841)-542-5102,contact64@provider.com
+65,Provider 065,General Practice,1866 Valley Ave,Hartford,CT,6981,(548)-255-6465,contact65@provider.com
+66,Provider 066,Gastroenterology,3978 Central Ave,Fairfield,CT,6634,(649)-982-2567,contact66@provider.com
+67,Provider 067,Oncology,9585 Central Ave,New Haven,CT,6997,(262)-234-7183,contact67@provider.com
+68,Provider 068,Pediatrics,1165 Park Ave,New Haven,CT,6941,(652)-256-5939,contact68@provider.com
+69,Provider 069,Psychiatry,7175 Central Ave,New Haven,CT,6693,(257)-772-1855,contact69@provider.com
+70,Provider 070,Dermatology,6349 Valley Ave,New Haven,CT,6632,(970)-620-4819,contact70@provider.com
+71,Provider 071,Psychiatry,273 Valley Ave,Bridgeport,CT,6475,(638)-835-2659,contact71@provider.com
+72,Provider 072,Pediatrics,525 Valley Ave,Fairfield,CT,6336,(801)-397-2769,contact72@provider.com
+73,Provider 073,Orthopedics,301 Highland Ave,Waterbury,CT,6069,(807)-398-3064,contact73@provider.com
+74,Provider 074,Gastroenterology,4298 Lake Ave,Bridgeport,CT,6492,(942)-835-8284,contact74@provider.com
+75,Provider 075,Radiology,4083 Park Ave,New Haven,CT,6061,(330)-519-8140,contact75@provider.com
+76,Provider 076,Gastroenterology,5961 Lake Ave,Fairfield,CT,6906,(754)-994-3385,contact76@provider.com
+77,Provider 077,Radiology,7792 Lake Ave,Fairfield,CT,6351,(498)-577-1132,contact77@provider.com
+78,Provider 078,Gastroenterology,9708 Park Ave,New Haven,CT,6243,(719)-772-1894,contact78@provider.com
+79,Provider 079,Neurology,5733 Park Ave,Hartford,CT,6655,(406)-270-6595,contact79@provider.com
+80,Provider 080,General Practice,7894 Valley Ave,Fairfield,CT,6709,(539)-792-6499,contact80@provider.com
+81,Provider 081,Psychiatry,5009 Valley Ave,Stamford,CT,6166,(307)-665-1691,contact81@provider.com
+82,Provider 082,Oncology,3694 Central Ave,Waterbury,CT,6228,(909)-435-8643,contact82@provider.com
+83,Provider 083,Psychiatry,3592 Park Ave,Bridgeport,CT,6752,(986)-539-7158,contact83@provider.com
+84,Provider 084,General Practice,6658 Park Ave,New Haven,CT,6371,(210)-275-6863,contact84@provider.com
+85,Provider 085,Cardiology,9188 Central Ave,Hartford,CT,6297,(650)-399-6896,contact85@provider.com
+86,Provider 086,Cardiology,586 Park Ave,Hartford,CT,6290,(378)-424-5292,contact86@provider.com
+87,Provider 087,Radiology,5667 Highland Ave,Hartford,CT,6182,(400)-222-3884,contact87@provider.com
+88,Provider 088,Dermatology,1757 Central Ave,Waterbury,CT,6140,(588)-870-2818,contact88@provider.com
+89,Provider 089,Pediatrics,3544 Lake Ave,Bridgeport,CT,6245,(578)-581-3807,contact89@provider.com
+90,Provider 090,Gastroenterology,7206 Central Ave,New Haven,CT,6147,(333)-394-4140,contact90@provider.com
+91,Provider 091,Gastroenterology,6296 Lake Ave,Stamford,CT,6613,(639)-851-5006,contact91@provider.com
+92,Provider 092,Cardiology,9722 Park Ave,Fairfield,CT,6301,(352)-535-5049,contact92@provider.com
+93,Provider 093,Cardiology,4688 Park Ave,Fairfield,CT,6991,(798)-700-4428,contact93@provider.com
+94,Provider 094,Orthopedics,7811 Highland Ave,New Haven,CT,6171,(720)-597-9342,contact94@provider.com
+95,Provider 095,Pediatrics,8268 Highland Ave,Bridgeport,CT,6183,(529)-929-7125,contact95@provider.com
+96,Provider 096,Gastroenterology,8018 Valley Ave,Bridgeport,CT,6274,(795)-610-1599,contact96@provider.com
+97,Provider 097,General Practice,3696 Park Ave,Bridgeport,CT,6883,(440)-605-4581,contact97@provider.com
+98,Provider 098,Dermatology,7063 Valley Ave,Fairfield,CT,6160,(583)-460-2388,contact98@provider.com
+99,Provider 099,Radiology,1476 Lake Ave,Bridgeport,CT,6531,(560)-435-1674,contact99@provider.com
+100,Provider 100,Oncology,8492 Highland Ave,Stamford,CT,6436,(661)-678-8086,contact100@provider.com
